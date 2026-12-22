@@ -1,0 +1,42 @@
+[
+  {
+    "id": "t_underbrush_season_spring",
+    "fg": "t_underbrush",
+    "bg": "t_grass"
+  },
+  {
+    "id": "t_underbrush_harvested_season_spring",
+    "fg": "t_underbrush_harvested",
+    "bg": "t_grass"
+  },
+  {
+    "id": "t_underbrush_season_summer",
+    "fg": "t_underbrush",
+    "bg": "t_grass_summer"
+  },
+  {
+    "id": "t_underbrush_harvested_season_summer",
+    "fg": "t_underbrush_harvested",
+    "bg": "t_grass_summer"
+  },
+  {
+    "id": "t_underbrush_season_autumn",
+    "fg": "t_underbrush_autumn",
+    "bg": "t_grass_autumn"
+  },
+  {
+    "id": "t_underbrush_harvested_season_autumn",
+    "fg": "t_underbrush_harvested_autumn",
+    "bg": "t_grass_autumn"
+  },
+  {
+    "id": "t_underbrush_season_winter",
+    "fg": "t_underbrush_winter",
+    "bg": "t_grass_winter"
+  },
+  {
+    "id": "t_underbrush_harvested_season_winter",
+    "fg": "t_underbrush_harvested_winter",
+    "bg": "t_grass_winter"
+  }
+]
