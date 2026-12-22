@@ -1,0 +1,83 @@
+[
+  {
+    "id": [
+      "t_tree_apple_harvested_season_spring",
+    "t_tree_apricot_harvested_season_spring",
+    "t_tree_cherry_harvested_season_spring",
+    "t_tree_peach_harvested_season_spring",
+    "t_tree_pear_harvested_season_spring",
+    "t_tree_plum_harvested_season_spring",
+    "t_tree_apple_season_spring",
+    "t_tree_apricot_season_spring",
+    "t_tree_cherry_season_spring",
+    "t_tree_peach_season_spring",
+    "t_tree_pear_season_spring",
+    ],
+    "fg": [ "t_tree_apple" ],
+    "bg": [ "t_grass_64x80" ],
+    "rotates": false
+  },
+  {
+    "id": [
+      "t_tree_apple_harvested_season_summer",
+    "t_tree_apricot_harvested_season_summer",
+    "t_tree_cherry_harvested_season_summer",
+    "t_tree_peach_harvested_season_summer",
+    "t_tree_pear_harvested_season_summer",
+    "t_tree_plum_harvested_season_summer",
+    "t_tree_apple_season_summer",
+    "t_tree_apricot_season_summer",
+    "t_tree_cherry_season_summer",
+    "t_tree_peach_season_summer",
+    "t_tree_pear_season_summer",
+    ],
+    "fg": [ "t_tree_apple" ],
+    "bg": [ "t_grass_summer_64x80" ],
+    "rotates": false
+  },
+  {
+    "id": [
+      "t_tree_apple_harvested_season_autumn",
+    "t_tree_apricot_harvested_season_autumn",
+    "t_tree_cherry_harvested_season_autumn",
+    "t_tree_peach_harvested_season_autumn",
+    "t_tree_pear_harvested_season_autumn",
+    "t_tree_plum_harvested_season_autumn"
+    ],
+    "fg": [ "t_tree_apple_harvested_autumn" ],
+    "bg": [ "t_grass_autumn_64x80" ],
+    "rotates": false
+  },
+  {
+    "id": [
+      "t_tree_apple_season_autumn",
+    "t_tree_apricot_season_autumn",
+    "t_tree_cherry_season_autumn",
+    "t_tree_peach_season_autumn",
+    "t_tree_pear_season_autumn",
+    "t_tree_plum_season_autumn"
+    ],
+    "fg": [ "t_tree_apple_autumn" ],
+    "bg": [ "t_grass_autumn_64x80" ],
+    "rotates": false
+  },
+  {
+    "id": [
+      "t_tree_apple_harvested_season_winter",
+    "t_tree_apricot_harvested_season_winter",
+    "t_tree_cherry_harvested_season_winter",
+    "t_tree_peach_harvested_season_winter",
+    "t_tree_pear_harvested_season_winter",
+    "t_tree_plum_harvested_season_winter",
+    "t_tree_apple_season_winter",
+    "t_tree_apricot_season_winter",
+    "t_tree_cherry_season_winter",
+    "t_tree_peach_season_winter",
+    "t_tree_pear_season_winter",
+    "t_tree_plum_season_winter"
+    ],
+    "fg": [ "t_tree_apple_winter" ],
+    "bg": [ "t_grass_winter_64x80" ],
+    "rotates": false
+  }
+]
